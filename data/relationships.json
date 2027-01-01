@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "relationships": [
+    {
+      "type": "marriage",
+      "person1_id": "M022",
+      "person2_id": "M023",
+      "notes": "Founding couple."
+    },
+    {
+      "type": "marriage",
+      "person1_id": "M001",
+      "person2_id": "M002",
+      "notes": "Annah Mogofe and Zackeria Mogofe."
+    },
+    {
+      "type": "marriage",
+      "person1_id": "M024",
+      "person2_id": "M030",
+      "notes": "Maaleho Tshehla and E Tshehla."
+    },
+    {
+      "type": "marriage",
+      "person1_id": "M025",
+      "person2_id": "M042",
+      "notes": "Titose Ramoshaba and Motsatsi."
+    },
+    {
+      "type": "marriage",
+      "person1_id": "M026",
+      "person2_id": "M049",
+      "notes": "Daniel Ramoshaba; spouse's first name pending."
+    }
+  ]
+}
